@@ -91,6 +91,8 @@ if __name__ == "__main__":
     c2 = add_contact("Bob Martinez", "bob@example.com")
     c3 = add_contact("Carol Singh",  "carol@example.com",  "555-0303")
     print(f"  Created: {c1}, {c2}, {c3}")
+    add_contact("David Okafor", "david@example.com", "555-0404")
+    add_contact("Eve Brown", "eve@example.com")
 
     # List all
     print("\nAll contacts:")
